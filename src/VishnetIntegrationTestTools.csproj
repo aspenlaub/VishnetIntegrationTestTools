@@ -40,6 +40,6 @@
   <ItemGroup>
     <PackageReference Include="MSTest.TestAdapter" Version="4.5.3" />
     <PackageReference Include="MSTest.TestFramework" Version="4.5.3" />
-    <PackageReference Include="TashClient" Version="2.0.2714.526" />
+    <PackageReference Include="TashClient" Version="2.0.2716.491" />
   </ItemGroup>
 </Project>
